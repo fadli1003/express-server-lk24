@@ -68,11 +68,11 @@ const movieSchema = mongoose.Schema({
 },{ timestamps: true });
 
 // change key _id to id
-BookSchema.virtual('id').get(function () {
+movieSchema.virtual('id').get(function () {
 	return this._id.toHexString();
 });
 
-BookSchema.set('toJSON', {
+movieSchema.set('toJSON', {
 	virtuals: true,
 });
 

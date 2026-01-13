@@ -2,9 +2,11 @@ import express from "express"
 import { PORT, NODE_ENV } from "./config/env.js"
 import { connectDB } from "./database/mongodb.js"
 
+import movieRouter from "./routes/movie.routes.js"
+
 const server = express()
 
-//post
+server.use('/api/movie', movieRouter)
 server.use(express.json())
 
 server.get('/', (req, res) => res.send('hallo from express 💪🏽'))
