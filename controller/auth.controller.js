@@ -35,7 +35,8 @@ export const signIn = async (req, res, next) => {
 		}
 
 		res.status(200).json({
-			message: `Welcome back ${user.name}`,
+			message: `Login success`,
+			success: true,
 			data: {
 				name: user.name,
 				email: user.email,
